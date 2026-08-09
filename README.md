@@ -16,7 +16,7 @@ I build software to understand low-level architecture, systems logic, and data p
 
 ### 📚 42 Lausanne Projects Software Engineering Program
 
-Rigorous, project-based computer science curriculum focused on low-level programming, software architecture, and systems logic in C and C++. Hands-on coursework includes recreating a UNIX command interpreter (minishell) to master process management and parsing, engineering an event-driven IRC server (ft_irc) using object-oriented C++ and network socket programming, configuring network topologies and IP routing protocols (netpractice), and developing a 2D graphical game engine (so_long). All development is executed in Linux/UNIX environments under strict peer-to-peer code review standards and version control with Git.
+* **Rigorous, project-based computer science curriculum focused on low-level programming, software architecture, and systems logic in C and C++. Hands-on coursework includes recreating a UNIX command interpreter (minishell) to master process management and parsing, engineering an event-driven IRC server (ft_irc) using object-oriented C++ and network socket programming, configuring network topologies and IP routing protocols (netpractice), and developing a 2D graphical game engine (so_long). All development is executed in Linux/UNIX environments under strict peer-to-peer code review standards and version control with Git.
 ---
 
 ### 📫 Connect with me
