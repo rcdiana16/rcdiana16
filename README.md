@@ -24,8 +24,9 @@ I build software to understand low-level architecture, systems logic, and data p
   * Designing a structured risk framework covering areas such as confidentiality, liability, data protection and jurisdiction.
   * Linking risk assessments to the underlying contractual clause as evidence.
   * Exploring human-in-the-loop review and traceability to reduce hallucination and improve reliability.
+    
 Objective: transform legal expertise into a structured, explainable contract-analysis workflow rather than a generic legal
-chatbot.  -- In Development  
+chatbot.  -- IN DEVELOPMENT 
 
 ---
 
